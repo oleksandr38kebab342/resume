@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Олександр Новицький — Python Backend Developer</title>
-<meta name="description" content="Резюме Олександра Новицького — Python Backend Developer: FastAPI, PostgreSQL, парсинг даних на Playwright, автоматизація бізнес-процесів.">
+<meta name="description" content="Резюме Олександра Новицького — Python Backend Developer: FastAPI, MongoDB, парсинг на Playwright, інтеграції та автоматизація бізнес-процесів.">
 <meta name="author" content="Олександр Новицький (Oleksandr Novytskyi)">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Олександр Новицький — Python Backend Developer">
-<meta property="og:description" content="FastAPI, PostgreSQL, парсинг даних на Playwright, автоматизація бізнес-процесів.">
+<meta property="og:description" content="FastAPI, MongoDB, парсинг на Playwright, інтеграції та автоматизація бізнес-процесів.">
 <meta property="og:url" content="https://oleksandr38kebab342.github.io/resume/">
 <meta property="og:image" content="https://oleksandr38kebab342.github.io/resume/photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +23,7 @@
     <img class="photo" src="photo.jpg" alt="Фото Олександра Новицького" width="112" height="112">
     <div class="header-text">
       <h1>Олександр <span>Новицький</span></h1>
-      <p class="role">Python Backend Developer · парсинг та автоматизація</p>
+      <p class="role">Python Backend Developer · парсинг, автоматизація, AI</p>
       <ul class="contacts">
         <li>
           <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
@@ -55,37 +55,52 @@
     <section>
       <h2>Про мене</h2>
       <p class="about">
-        Backend-розробник на Python із 3 роками досвіду: комерційна backend-розробка, далі — самозайнятість із фокусом на парсинг, аналіз даних та автоматизацію бізнес-процесів. Проєктую REST API на FastAPI (PostgreSQL, SQLAlchemy, Redis, Docker), пишу скрапери на Playwright та пайплайни з LLM. Тримаю власну серверну інфраструктуру на Proxmox.
+        Python backend-розробник, 3 роки досвіду. FastAPI, PostgreSQL, MongoDB, Redis. Парсинг сайтів з антибот-захистом (Playwright, проксі), інтеграції та автоматизація бізнес-процесів. Docker, Linux, Kubernetes (k3s), локальні LLM. У розробці використовую AI-агентів (Claude Code, Codex).
       </p>
     </section>
 
     <section>
       <h2>Досвід</h2>
 
-      <!-- TODO: додати роки (наприклад «2025 — дотепер») у .job-meta -->
       <article class="job">
-        <h3>Python-розробник · самозайнятий</h3>
-        <p class="job-meta">Парсинг, аналіз даних, автоматизація</p>
+        <h3>Python-розробник · e-commerce компанія (самозайнятий)</h3>
+        <p class="job-meta">квітень 2026 — дотепер · Python · FastAPI · MongoDB · Playwright</p>
         <ul class="bullets">
-          <li>Автоматизую рутинні процеси торгової компанії (останній проєкт) — замінюю ручні операції скриптами та пайплайнами.</li>
-          <li>Розробляю парсери на Playwright для сайтів з антибот-захистом (Cloudflare, динамічний JS): перехоплення мережевих запитів, GraphQL-ендпоінти, ротація проксі.</li>
-          <li>Побудував у n8n багатокроковий пайплайн збору контенту з AI-фільтрацією (реклама, дублікати) та семантичним рерайтингом перед публікацією в Telegram.</li>
+          <li>Парсери постачальників на Playwright: збір через sitemap, черга URL з повторами, ротація проксі, обхід Akamai і Cloudflare, сайти з авторизацією.</li>
+          <li>Інтеграції з CRM і сервісами аналітики продажів, Telegram-сповіщення, фонові задачі.</li>
+          <li>Виправлення за результатами безпекового аудиту: SSRF, CSP, контроль доступу, обмеження спроб входу.</li>
+          <li>Автоматизація рутинних процесів компанії.</li>
         </ul>
       </article>
 
-      <!-- TODO: додати роки та, якщо можна, сферу компанії (наприклад «фінтех») -->
+      <!-- TODO: додати роки -->
       <article class="job">
         <h3>Backend Developer · комерційна розробка</h3>
         <p class="job-meta">Компанія під NDA · Python, FastAPI</p>
         <ul class="bullets">
-          <li>Розробляв і підтримував REST API на FastAPI: проєктування схем БД, оптимізація SQL-запитів, міграції (SQLAlchemy, Alembic).</li>
-          <li>Реалізовував автентифікацію та контроль доступу (JWT, OAuth2, RBAC), покривав код unit- та інтеграційними тестами (pytest).</li>
+          <li>REST API на FastAPI: проєктування схем БД, оптимізація SQL-запитів, міграції (SQLAlchemy, Alembic).</li>
+          <li>Автентифікація та контроль доступу: JWT, OAuth2, RBAC. Unit- та інтеграційні тести (pytest).</li>
         </ul>
       </article>
     </section>
 
     <section>
       <h2>Проєкти</h2>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>GPU-кластер на Proxmox із чергою задач</h3>
+        </div>
+        <ul class="tags">
+          <li>Proxmox</li><li>VFIO</li><li>k3s</li><li>Kueue</li><li>NVIDIA</li><li>Prometheus</li><li>Grafana</li>
+        </ul>
+        <ul class="bullets">
+          <li>Прокидання 2 GPU NVIDIA у віртуальну машину (VFIO/IOMMU).</li>
+          <li>k3s і планувальник Kueue: пріоритети задач, позичання вільних карт, витіснення фонових задач.</li>
+          <li>Моніторинг GPU: DCGM, Prometheus, Grafana; дашборд сервера в k3s з доступом лише на читання.</li>
+          <li>Локальні LLM (Ollama, OpenAI-сумісний API) і генерація зображень (ComfyUI) як Kubernetes Job.</li>
+        </ul>
+      </article>
 
       <article class="card">
         <div class="card-head">
@@ -96,8 +111,7 @@
           <li>FastAPI (async)</li><li>PostgreSQL</li><li>Alembic</li><li>Redis</li><li>Prometheus</li><li>pytest</li>
         </ul>
         <ul class="bullets">
-          <li>Асинхронний сервіс: воронка стадій ліда, історія активностей, AI-оцінка та передача у продажі.</li>
-          <li>JWT-авторизація з ролями, rate limiting на Redis, журнал аудиту, метрики Prometheus і структуровані JSON-логи.</li>
+          <li>Асинхронний API: стадії ліда, AI-оцінка, JWT і ролі, rate limiting на Redis, журнал аудиту, метрики.</li>
         </ul>
       </article>
 
@@ -107,38 +121,10 @@
           <a class="repo" href="https://github.com/oleksandr38kebab342/bayo_test" target="_blank" rel="noopener">GitHub&nbsp;↗</a>
         </div>
         <ul class="tags">
-          <li>FastAPI</li><li>Redis Streams</li><li>PostgreSQL</li><li>GitHub Actions</li><li>mypy</li><li>ruff</li>
+          <li>FastAPI</li><li>Redis Streams</li><li>PostgreSQL</li><li>GitHub Actions</li><li>mypy</li>
         </ul>
         <ul class="bullets">
-          <li>Два незалежні сервіси: прийом лідів у чергу та API аналітики з фоновим воркером (retry, dead-letter queue, дедуплікація).</li>
-          <li>CI на GitHub Actions: лінтер, перевірка типів, smoke-тест міграцій і тести з порогом покриття 80%.</li>
-        </ul>
-      </article>
-
-      <article class="card">
-        <div class="card-head">
-          <h3>Менеджер браузерних профілів для парсингу</h3>
-          <a class="repo" href="https://github.com/oleksandr38kebab342/anty-detect-browser" target="_blank" rel="noopener">GitHub&nbsp;↗</a>
-        </div>
-        <ul class="tags">
-          <li>Playwright (async)</li><li>Flet</li><li>SQLite</li><li>requests</li>
-        </ul>
-        <ul class="bullets">
-          <li>Десктопний застосунок для запуску ізольованих Playwright-профілів: окремі cookies, User-Agent під ОС і власний проксі на кожен профіль.</li>
-          <li>Імпорт проксі з файлу, масова перевірка їх працездатності, збереження та відновлення відкритих вкладок.</li>
-        </ul>
-      </article>
-
-      <article class="card">
-        <div class="card-head">
-          <h3>Домашня серверна інфраструктура</h3>
-        </div>
-        <ul class="tags">
-          <li>Proxmox</li><li>Docker</li><li>CI/CD</li><li>Prometheus</li><li>Grafana</li><li>Ollama</li>
-        </ul>
-        <ul class="bullets">
-          <li>Адмініструю двопроцесорний сервер на Proxmox: контейнери та ВМ під власні сервіси, автоматична збірка Docker-образів і деплой.</li>
-          <li>Моніторинг серверів і контейнерів (Prometheus, Grafana); локальні LLM через Ollama та OpenClaw для coding-агентів.</li>
+          <li>Черга лідів і фоновий воркер: retry, dead-letter queue, дедуплікація. CI: лінтер, mypy, покриття тестами від 80%.</li>
         </ul>
       </article>
     </section>
@@ -152,27 +138,27 @@
 
       <h3>Мови та БД</h3>
       <ul class="pills">
-        <li class="hl">Python</li><li>SQL</li><li>PostgreSQL</li><li>SQLite</li><li>Redis</li>
+        <li class="hl">Python</li><li>TypeScript</li><li>SQL</li><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li>
       </ul>
 
       <h3>Backend</h3>
       <ul class="pills">
-        <li class="hl">FastAPI</li><li>SQLAlchemy</li><li>Alembic</li><li>REST API</li><li>GraphQL</li><li>pytest</li>
+        <li class="hl">FastAPI</li><li>SQLAlchemy</li><li>Alembic</li><li>REST API</li><li>pytest</li><li>React</li>
       </ul>
 
       <h3>Парсинг та автоматизація</h3>
       <ul class="pills">
-        <li class="hl">Playwright</li><li>Selenium</li><li>BeautifulSoup</li><li>n8n</li><li>Firecrawl</li>
+        <li class="hl">Playwright</li><li>Selenium</li><li>BeautifulSoup</li><li>n8n</li><li>проксі-пули</li>
       </ul>
 
       <h3>Інфраструктура</h3>
       <ul class="pills">
-        <li>Docker</li><li>Linux</li><li>Git</li><li>GitHub Actions</li><li>Proxmox</li><li>Prometheus</li><li>Grafana</li>
+        <li>Docker</li><li>Linux</li><li>Proxmox</li><li>k3s</li><li>GitHub Actions</li><li>Prometheus</li><li>Grafana</li>
       </ul>
 
       <h3>AI</h3>
       <ul class="pills">
-        <li>Ollama</li><li>LLM-інтеграції</li>
+        <li>Ollama</li><li>LLM API</li><li>Claude Code</li><li>Codex</li>
       </ul>
     </section>
 
